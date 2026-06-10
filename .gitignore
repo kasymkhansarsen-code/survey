@@ -1,0 +1,6 @@
+.env
+*.env
+__pycache__/
+*.pyc
+outputs/
+data/questionnaire_data.csv
